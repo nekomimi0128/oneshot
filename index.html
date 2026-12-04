@@ -11,13 +11,21 @@
   <a href="policy.html">企業理念・ポリシー</a>
 </nav>
   <style>
-  body { font-family: "Yu Gothic", "Meiryo", sans-serif; max-width: 700px; margin: auto; padding: 2rem; background: #f0f0f0; color: #222; }
-  h1 { color: #00539C; border-bottom: 3px solid #00539C; padding-bottom: 0.3rem; }
-  a { text-decoration: none; color: #0077cc; }
+  :root {
+    --bg: #272b2e; --panel: #1d2023; --line: #3a4045;
+    --text: #f2f4f6; --sub: #9aa3ab; --accent: #e6c87a;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+  body { font-family: "BIZ UDGothic", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif; max-width: 700px; margin: auto; padding: 2rem; background: var(--bg); color: var(--text); }
+  nav { font-family: var(--mono); font-size: 0.9rem; color: var(--sub); margin-bottom: 1.5rem; }
+  nav a { color: var(--sub); }
+  h1 { color: var(--text); border-bottom: 2px solid var(--accent); padding-bottom: 0.3rem; }
+  a { text-decoration: none; color: var(--accent); }
   a:hover { text-decoration: underline; }
-  .news-item { background: #fff; padding: 1rem; margin-bottom: 1rem; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+  .news-item { background: var(--panel); border: 1px solid var(--line); padding: 1rem; margin-bottom: 1rem; }
   .news-title { font-size: 1.2rem; margin-bottom: 0.5rem; }
-  .news-summary { color: #555; }
+  .news-summary { color: var(--sub); }
+  footer { color: var(--sub); font-size: 0.85rem; }
 </style>
 </head>
 <body>
